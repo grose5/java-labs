@@ -1,0 +1,29 @@
+# Java compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Build directories
+**/target/
+**/build/
+**/bin/
+**/out/
+
+# IDE files
+**/.idea/
+**/*.iml
+**/.project
+**/.classpath
+**/.settings/
+**/.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Maven
+**/pom.xml.tag
+**/pom.xml.releaseBackup
+pom.xml.versionsBackup
